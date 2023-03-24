@@ -23,8 +23,8 @@ NUMERO --> numero.java
    - Calcular el factorial _{desarollador Oscar}_
    - Dado un nº en segundos pasarlo a horas, min , sec _{desarollador Enrique}_
    - 15 primeros nº de la serie de Pell _{desarollador Enrique}_
-   - nº de Amstrong _{desarollador Oscar}_
-   - nº de la suerte_ {desarollador Oscar}_
+   - nº de Amstrong  _{desarollador Oscar}_
+   - nº de la suerte _ {desarollador Oscar}_
 
 STRING --> cadena.java
    - Longitud de un nombre _{desarollador Oscar}_
