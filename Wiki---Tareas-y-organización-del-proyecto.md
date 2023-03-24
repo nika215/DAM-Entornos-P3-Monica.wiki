@@ -15,7 +15,7 @@ ARRAY --> lista.java (no la llamaremos array)
    - Calcular máximo _{desarollador Oscar}_
    - Calcular mínimo _{desarollador Enrique}_
    - Calcular media _{desarolladora  Rocio}_
-   - Ordenar array de mayor a menor_ {desarolladora  Mónica}_
+   - Ordenar array de mayor a menor _{desarolladora  Mónica}_
    - Mediana _{desarolladora  Mónica}_
 
 NUMERO --> numero.java
