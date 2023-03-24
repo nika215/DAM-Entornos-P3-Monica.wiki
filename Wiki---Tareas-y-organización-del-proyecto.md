@@ -33,7 +33,7 @@ STRING --> cadena.java
    - Veces que se repite una letra  _{desarollador Enrique}_
    - Dados 2 strings repetirlos tantas veces como diga el usuario {desarollador Oscar}
    - Dado un string repetir sus letras en orden tantas veces como diga el usuario _{desarollador Enrique}_
-   - Dados 2 strings , borrar el primero del segundo si coincide una palabra
+   - Dados 2 strings , borrar el primero del segundo si coincide una palabra 
 
 
 Para mas detalles de como se realizan las tareas revisad los comentarios del kanvan del proyecto.
